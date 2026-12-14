@@ -50,8 +50,6 @@ Build real-world projects and become a Software Engineer.
 ⚡ Fun Fact:
 I love solving LeetCode problems and building modern web projects
 
-⚡ Quick Profile
-
 <p align="center">
 
 <table>
